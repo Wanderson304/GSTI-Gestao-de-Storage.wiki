@@ -24,6 +24,7 @@ _**Synology**_
 
 _**QNAP**_
 
+[Guia do QNAP NAS](https://www.youtube.com/watch?v=3-Ep9i0KG2I&list=PLLnaBZhyArjJapot3lCCJvKb1uok-cTBS) <br>
 [Como Configurar ARMAZENAMENTO no QNAP | Guia do QNAP NAS](https://www.youtube.com/watch?v=bvbsuS3tQdM) <br>
 [O que é um QNAP? | O Guia do QNAP NA](https://www.youtube.com/watch?v=3-Ep9i0KG2I) <br>
 [QNAP QTS: Saiba como funciona o sistema operacional de um NAS QNAP](https://www.youtube.com/watch?v=YlEbkHnjiYM) <br>
