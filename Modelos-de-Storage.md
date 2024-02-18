@@ -7,6 +7,7 @@ _**Dell**_
 
 [Conheça o PowerStore da Dell EMC na Prática!](https://www.youtube.com/watch?v=yhZ1gON_uOc) <br>
 [Configurando Storage Equallogic PS6210](https://www.youtube.com/watch?v=PBl2N5_QQkM) <br>
+[Dell EMC Storage Training Videos](https://www.youtube.com/playlist?list=PLHpRPyVWc78mEr2OsMwf22lXvuX3JXfZm)
 
 _**HP**_
 
