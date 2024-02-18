@@ -7,8 +7,8 @@ _**Dell**_
 
 _**HP**_
 
-[???]() <br>
-[???]() <br>
+[Storage HPE StoreEasy 1450 8TB com dicas para Backup](https://www.youtube.com/watch?v=ezgsRHr57fY) <br>
+[HPE Apollo 4200 Gen10 Plus Data Storage Server Product Tour](https://www.youtube.com/watch?v=5cpHX_W4fZY) <br>
 
 _**Synology**_
 
@@ -16,5 +16,14 @@ _**Synology**_
 [Servidor Synology NAS](https://www.synology.com/en-br/dsm/solution/what-is-nas/for-home) <br>
 [Curso Synology NAS](https://www.youtube.com/watch?v=5ENr2Uh18bA&list=PLxatknzLa1fK5DQjd-mnYVQG9CmMEVkXW) <br>
 
+[ARMAZENAMENTO DO Synology DiskStation DS220j](https://www.youtube.com/watch?v=-9BW73iqg3E) <br>
+[TENHA SUA PRÓPRIA NUVEM DE DADOS | NAS Synology DS220J](https://www.youtube.com/watch?v=AgBytQ9QF0s) <br>
+[MONTEI a MINHA CLOUD PRIVADA + SEGURA🔒NAS Synology DiskStation DS220+☁️ Unboxing Análise Português](https://www.youtube.com/watch?v=9XZIE8R5tsE) <br>
 
+_**QNAP**_
+
+[Como Configurar ARMAZENAMENTO no QNAP | Guia do QNAP NAS](https://www.youtube.com/watch?v=bvbsuS3tQdM) <br>
+[O que é um QNAP? | O Guia do QNAP NA](https://www.youtube.com/watch?v=3-Ep9i0KG2I) <br>
+[]() <br>
+[]() <br>
 
