@@ -10,8 +10,11 @@ _**HP**_
 [???]() <br>
 [???]() <br>
 
-_**Populares**_
+_**Synology**_
 
-[???]() <br>
-[???]() <br>
+[Overview Servidor Synology NAS](https://www.youtube.com/watch?v=U6lYZA9g0aM) <br>
+[Servidor Synology NAS](https://www.synology.com/en-br/dsm/solution/what-is-nas/for-home) <br>
+[Curso Synology NAS](https://www.youtube.com/watch?v=5ENr2Uh18bA&list=PLxatknzLa1fK5DQjd-mnYVQG9CmMEVkXW) <br>
+
+
 
