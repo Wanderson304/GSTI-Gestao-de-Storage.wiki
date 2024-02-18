@@ -2,6 +2,7 @@
 
 [Mondelos de equipamentos de Backup NAS](https://www.youtube.com/watch?v=Znm49YNY_UE&list=PL0IOfGLvL5EQ2pe7PiGdDWwQcunIfJrB9) <br>
 [Storage Dell EqualLogic PS6100 com 9,94TB livres em RAID-6 é melhor que NAS Qnap, Synology, Seagate?](https://www.youtube.com/watch?v=CSNGMUjbtjA) <br>
+[TOP 10 Melhores SERVIDORES NAS DE 2023](https://www.youtube.com/watch?v=-xE85JlA17k) <br>
 
 _**Dell**_
 
