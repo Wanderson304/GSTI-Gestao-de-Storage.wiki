@@ -1,5 +1,7 @@
 **Modelos de Storage**
 
+[Mondelos de equipamentos de Backup NAS](https://www.youtube.com/watch?v=Znm49YNY_UE&list=PL0IOfGLvL5EQ2pe7PiGdDWwQcunIfJrB9) <br>
+
 _**Dell**_
 
 [Conheça o PowerStore da Dell EMC na Prática!](https://www.youtube.com/watch?v=yhZ1gON_uOc) <br>
@@ -24,6 +26,7 @@ _**QNAP**_
 
 [Como Configurar ARMAZENAMENTO no QNAP | Guia do QNAP NAS](https://www.youtube.com/watch?v=bvbsuS3tQdM) <br>
 [O que é um QNAP? | O Guia do QNAP NA](https://www.youtube.com/watch?v=3-Ep9i0KG2I) <br>
-[]() <br>
-[]() <br>
+[QNAP QTS: Saiba como funciona o sistema operacional de um NAS QNAP](https://www.youtube.com/watch?v=YlEbkHnjiYM) <br>
+[Software de Backup Gratuito QNAP](https://www.youtube.com/watch?v=lq5q65FO5qs&list=PLPWVlvZIEVbnieqU20e3QSt6iPVBfLQZ5) <br>
+
 
