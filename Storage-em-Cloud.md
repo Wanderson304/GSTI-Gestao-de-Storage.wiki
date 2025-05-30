@@ -1,0 +1,17 @@
+**Storage em Cloud**
+
+**Storage AZURE**
+
+[????]() <br>
+
+**Storage AWS**
+
+[????]() <br>
+
+**Storage GCP*
+
+[????]() <br>
+
+**Storage ZADARA*
+
+[????]() <br>
