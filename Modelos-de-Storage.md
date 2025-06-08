@@ -25,6 +25,8 @@ _**Synology**_
 [TENHA SUA PRÓPRIA NUVEM DE DADOS | NAS Synology DS220J](https://www.youtube.com/watch?v=AgBytQ9QF0s) <br>
 [MONTEI a MINHA CLOUD PRIVADA + SEGURA🔒NAS Synology DiskStation DS220+☁️ Unboxing Análise Português](https://www.youtube.com/watch?v=9XZIE8R5tsE) <br>
 
+Obs: use o Operating System DSM para gestão de Backup.
+
 _**QNAP**_
 
 [Guia do QNAP NAS](https://www.youtube.com/watch?v=3-Ep9i0KG2I&list=PLLnaBZhyArjJapot3lCCJvKb1uok-cTBS) <br>
