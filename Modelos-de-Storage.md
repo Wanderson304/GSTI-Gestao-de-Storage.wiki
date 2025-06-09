@@ -20,6 +20,7 @@ _**Synology**_
 [Overview Servidor Synology NAS](https://www.youtube.com/watch?v=U6lYZA9g0aM) <br>
 [Servidor Synology NAS](https://www.synology.com/en-br/dsm/solution/what-is-nas/for-home) <br>
 [Curso Synology NAS](https://www.youtube.com/watch?v=5ENr2Uh18bA&list=PLxatknzLa1fK5DQjd-mnYVQG9CmMEVkXW) <br>
+[Como configurar um Synology NAS](https://www.youtube.com/watch?v=i1XKGT_dZLY&t=1153s) <br>
 
 [ARMAZENAMENTO DO Synology DiskStation DS220j](https://www.youtube.com/watch?v=-9BW73iqg3E) <br>
 [TENHA SUA PRÓPRIA NUVEM DE DADOS | NAS Synology DS220J](https://www.youtube.com/watch?v=AgBytQ9QF0s) <br>
